@@ -1,4 +1,3 @@
-# CLOUDly
 # 🌤️ CLOUDly — Weather App
 
 A clean, minimal weather web app built with vanilla JavaScript, HTML & CSS. Fetches real-time weather data using the OpenWeatherMap API and displays it with a modern frosted-glass UI.
@@ -33,7 +32,7 @@ A clean, minimal weather web app built with vanilla JavaScript, HTML & CSS. Fetc
 ## 📁 Project Structure
 
 ```
-skyo-weather-app/
+CLOUDly/
 │
 ├── index.html       # Main HTML structure
 ├── style.css        # All styling (frosted glass, flexbox layout)
@@ -49,12 +48,12 @@ skyo-weather-app/
 
 1. Clone the repo:
 ```bash
-git clone https://github.com/yourusername/skyo-weather-app.git
+git clone https://github.com/aaratrikabhardwaj/CLOUDly.git
 ```
 
 2. Navigate into the folder:
 ```bash
-cd skyo-weather-app
+cd CLOUDly
 ```
 
 3. Open `index.html` in your browser — that's it! No build tools or installations needed.
@@ -95,16 +94,11 @@ localStorage.setItem("recentCities", JSON.stringify(searches))
 
 ---
 
-## 📸 Screenshots
 
-> *(Add a screenshot of your app here after deploying!)*
-> Drag and drop an image into this README on GitHub to upload it.
-
----
 
 ## 🌐 Live Demo
 
-🔗 [View Live](https://yourusername.github.io/skyo-weather-app/)
+🔗 [View Live](https://aaratrikabhardwaj.github.io/CLOUDly/)
 
 ---
 
@@ -122,7 +116,7 @@ localStorage.setItem("recentCities", JSON.stringify(searches))
 ## 🙋‍♀️ Author
 
 **Aaratrika Bhardwaj**
-- LinkedIn: 
+- LinkedIn: [your LinkedIn link]
 - GitHub: [your GitHub link]
 
 ---
